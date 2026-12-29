@@ -1,0 +1,3 @@
+outputs:
+  a.txt:
+  dir/b.txt: {}

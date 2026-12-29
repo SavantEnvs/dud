@@ -1,0 +1,14 @@
+checksum: 0123456789abcdef
+command: python train.py data.csv model.bin
+working-dir: sub
+inputs:
+  data.csv:
+    checksum: abcdef0123
+    is-dir: false
+  train.py:
+outputs:
+  model.bin:
+    skip-cache: true
+  results:
+    is-dir: true
+    disable-recursion: true

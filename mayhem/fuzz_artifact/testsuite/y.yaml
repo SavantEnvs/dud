@@ -1,0 +1,3 @@
+checksum: abc123
+path: foo
+disable-recursion: true
